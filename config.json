@@ -1,5 +1,5 @@
 {
-  "$comment": "Switches read by the plugins of this account. Edit and push: plugins pick the change up within about an hour (GitHub's raw cache ~5 min + the plugin's own cache).",
+  "$comment": "Switches read by the plugins of this account. Edit and push: plugins pick the change up within about 20 minutes (GitHub's raw cache ~5 min + the plugin's own 15-minute cache).",
   "telegram": {
     "enabled": true,
     "welcome": true,
