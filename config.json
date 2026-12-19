@@ -1,5 +1,5 @@
 {
-  "$comment": "Interruptores que leen los plugins de xuper-plugin. Edita este archivo y haz commit: los plugins toman el cambio en unos 20 minutos (5 min de caché de GitHub + 15 min de caché del plugin). Las claves que empiezan con $ son solo documentación: los plugins las ignoran. Si este archivo queda roto (JSON inválido o un valor fuera de lo permitido), el anuncio se apaga en todos los plugins.",
+  "$comment": "Interruptores que leen los plugins de xuper-plugin. Edita este archivo y haz commit: los plugins toman el cambio en unos 10 minutos (5 min de caché de GitHub + 5 min de caché del plugin). Las claves que empiezan con $ son solo documentación: los plugins las ignoran. Si este archivo queda roto (JSON inválido o un valor fuera de lo permitido), el anuncio se apaga en todos los plugins.",
   "telegram": {
     "$help": {
       "que_es": "El anuncio del grupo de Telegram en los plugins con pantalla que NO piden identity/vault (los que piden identity ya obligan a unirse). Tiene dos partes: una ventana de bienvenida que sale una vez al abrir el plugin, y un botón flotante 'Telegram' fijo en el Home del plugin.",
