@@ -1,0 +1,13 @@
+{
+  "$comment": "Switches read by the plugins of this account. Edit and push: plugins pick the change up within about an hour (GitHub's raw cache ~5 min + the plugin's own cache).",
+  "telegram": {
+    "enabled": true,
+    "welcome": true,
+    "button": true,
+    "welcomeVersion": 1,
+    "url": "https://t.me/Kinoapptv",
+    "imageTv": "https://raw.githubusercontent.com/xuper-plugin/kino-assets/main/telegram/welcome-tv.jpg",
+    "imagePhone": "https://raw.githubusercontent.com/xuper-plugin/kino-assets/main/telegram/welcome-phone.jpg",
+    "exclude": []
+  }
+}
