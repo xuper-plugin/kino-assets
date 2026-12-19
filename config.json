@@ -16,7 +16,7 @@
     "enabled": true,
     "welcome": true,
     "button": true,
-    "welcomeVersion": 1,
+    "welcomeVersion": 2,
     "url": "https://t.me/Kinoapptv",
     "imageTv": "https://raw.githubusercontent.com/xuper-plugin/kino-assets/main/telegram/welcome-tv.jpg",
     "imagePhone": "https://raw.githubusercontent.com/xuper-plugin/kino-assets/main/telegram/welcome-phone.jpg",
