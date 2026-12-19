@@ -1,6 +1,18 @@
 {
-  "$comment": "Switches read by the plugins of this account. Edit and push: plugins pick the change up within about 20 minutes (GitHub's raw cache ~5 min + the plugin's own 15-minute cache).",
+  "$comment": "Interruptores que leen los plugins de xuper-plugin. Edita este archivo y haz commit: los plugins toman el cambio en unos 20 minutos (5 min de caché de GitHub + 15 min de caché del plugin). Las claves que empiezan con $ son solo documentación: los plugins las ignoran. Si este archivo queda roto (JSON inválido o un valor fuera de lo permitido), el anuncio se apaga en todos los plugins.",
   "telegram": {
+    "$help": {
+      "que_es": "El anuncio del grupo de Telegram en los plugins con pantalla que NO piden identity/vault (los que piden identity ya obligan a unirse). Tiene dos partes: una ventana de bienvenida que sale una vez al abrir el plugin, y un botón flotante 'Telegram' fijo en el Home del plugin.",
+      "enabled": "true = anuncio encendido; false = apagado del todo en todos los plugins (ni ventana ni botón). Es el interruptor principal.",
+      "welcome": "true = muestra la ventana de bienvenida (una sola vez por aparato y por versión). false = nunca la muestra; el botón puede seguir.",
+      "button": "true = muestra el botón flotante 'Telegram' en el Home del plugin (siempre, no desaparece). false = sin botón.",
+      "welcomeVersion": "Número entero desde 1. Cada persona ve la bienvenida una vez por versión. Para volver a mostrarla a TODOS (también a quien ya la cerró), por ejemplo con imágenes nuevas, súbelo: 1 -> 2 -> 3.",
+      "url": "Adónde lleva tocar la imagen o el botón en el celular. Debe empezar con https://t.me/ o https://telegram.me/. En la TV, el botón muestra este enlace como código QR.",
+      "imageTv": "Imagen de la bienvenida en la TV (horizontal 16:9, recomendado 1280x720, con el QR dentro). Debe ser https. Para cambiarla, sube un archivo con NOMBRE NUEVO (ej. telegram/welcome-tv-2.jpg) y pon aquí su URL: así nadie ve la versión vieja guardada en caché.",
+      "imagePhone": "Imagen de la bienvenida en el celular (vertical 3:4, recomendado 900x1200). Debe ser https. Al tocarla se abre 'url'. Mismo consejo: nombre nuevo para una imagen nueva.",
+      "exclude": "Lista de ids de plugins que nunca muestran el anuncio, ej. [\"megavideo\", \"cf-test\"]. El id es el campo 'id' del kino-plugin.json de cada plugin (ojo: fylmotv y fylmotv-livepage comparten el id 'fylmotv').",
+      "si_no_se_puede_leer": "Si un plugin no logra descargar este archivo, usa lo último que leyó; si nunca lo leyó, no muestra nada."
+    },
     "enabled": true,
     "welcome": true,
     "button": true,
